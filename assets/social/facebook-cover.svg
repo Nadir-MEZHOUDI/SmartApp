@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 624" width="1640" height="624" role="img" aria-label="SmartApp DZ — برامج ذكية صُنعت في الجزائر">
+  <!-- Facebook cover, 2x of 820x312. Keep text inside the centre 1280x500: phones crop the sides,
+       and the profile picture covers the bottom-left on desktop. -->
+  <style>@import url("https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=Manrope:wght@400&amp;family=IBM+Plex+Mono&amp;family=Tajawal:wght@400;700&amp;display=block");</style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fd8c6"/>
+      <stop offset="1" stop-color="#f07a44"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="10%" r="60%">
+      <stop offset="0" stop-color="#4fd8c6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#4fd8c6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="100%" cy="100%" r="50%">
+      <stop offset="0" stop-color="#f07a44" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#f07a44" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1640" height="624" fill="#070b0d"/>
+  <rect width="1640" height="624" fill="url(#grid)"/>
+  <rect width="1640" height="624" fill="url(#glow)"/>
+  <rect width="1640" height="624" fill="url(#glow2)"/>
+
+  <g transform="translate(772,70) scale(2.4)">
+    <path d="M20 2 L36 10 L36 26 L20 34 L4 26 L4 10 Z" fill="none" stroke="url(#g)" stroke-width="2.4"/>
+    <path d="M12 12 Q20 8 20 16 Q20 24 28 20" fill="none" stroke="url(#g)" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="12" cy="12" r="2.5" fill="#4fd8c6"/>
+    <circle cx="28" cy="20" r="2.5" fill="#f07a44"/>
+    <circle cx="20" cy="16" r="2" fill="url(#g)"/>
+  </g>
+
+  <text x="820" y="236" text-anchor="middle" font-family="Tajawal,Noto Kufi Arabic,Segoe UI,Tahoma,sans-serif" font-size="66" font-weight="700" fill="#e8f1f2">برامج ذكية صُنعت في الجزائر</text>
+  <text x="820" y="300" text-anchor="middle" font-family="Manrope,Segoe UI,system-ui,sans-serif" font-size="30" fill="#9fb2b6">Logiciels pour pharmacies et entreprises · Software that businesses run on</text>
+
+  <g font-family="Sora,Segoe UI,system-ui,sans-serif" font-size="26" font-weight="600" text-anchor="middle">
+    <rect x="410" y="350" width="250" height="60" rx="30" fill="#0f171b" stroke="#4fd8c6" stroke-opacity=".45"/>
+    <text x="535" y="389" fill="#4fd8c6">SmartCHIFA</text>
+    <rect x="695" y="350" width="250" height="60" rx="30" fill="#0f171b" stroke="#4fd8c6" stroke-opacity=".45"/>
+    <text x="820" y="389" fill="#4fd8c6">SmartPharm</text>
+    <rect x="980" y="350" width="250" height="60" rx="30" fill="#0f171b" stroke="#f07a44" stroke-opacity=".45"/>
+    <text x="1105" y="389" fill="#f07a44">Pharma Calc</text>
+  </g>
+
+  <text x="820" y="478" text-anchor="middle" font-family="IBM Plex Mono,Consolas,ui-monospace,monospace" font-size="26" fill="#6d8288" letter-spacing="3">smartappdz.org</text>
+</svg>

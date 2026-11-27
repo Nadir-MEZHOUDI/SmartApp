@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#b43d12;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#005f5f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="#f4efe4"/>
+  <!-- Main hexagonal shape -->
+  <path d="M256 64 L432 160 L432 352 L256 448 L80 352 L80 160 Z" fill="none" stroke="url(#iconGradient)" stroke-width="24"/>
+  <!-- Inner S curve representing Smart -->
+  <path d="M160 160 Q256 96 256 224 Q256 352 352 288" fill="none" stroke="url(#iconGradient)" stroke-width="28" stroke-linecap="round"/>
+  <!-- Connection dots -->
+  <circle cx="160" cy="160" r="28" fill="#b43d12"/>
+  <circle cx="352" cy="288" r="28" fill="#005f5f"/>
+  <circle cx="256" cy="224" r="24" fill="url(#iconGradient)"/>
+</svg>
